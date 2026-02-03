@@ -1,0 +1,3 @@
+// express helps to reduce the node.js code 
+it internally manages req and res 
+req->midware1->midware2->next
